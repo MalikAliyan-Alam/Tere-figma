@@ -1,0 +1,89 @@
+.terelogo{
+    width: 175px !important;
+    height: 51px;
+}
+
+
+
+.herobtn{
+    width: 180px !important;
+    height: 66px  !important;
+    border: none;
+    margin-top: 27px;
+}
+
+.applycont{
+    background-color: #75BF7A;
+}
+.heroimg{
+    width: 615px !important;
+    height: 400px !important;
+
+}
+
+.applyinput{
+    width: 499px;
+    height: 47px;
+    border-radius: 4px;
+    border: none;
+}
+
+.applybtn{
+    width: 156px;
+    height: 47px;
+    border-radius: 2px;
+}
+
+.benetere{
+    color: #75BF7A;
+}
+
+
+.beneitems{
+    width: 80%  !important;
+
+    }
+
+
+.benetext{
+    width: 385px;
+}
+
+.wraptext{
+    width: 218px;
+}
+
+
+
+@media (max-width:786px){
+    .applybtn{
+        width: 100%;
+    }
+
+    .applyinput{
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .applycont{
+        width: 90%;
+        
+    }
+
+    .beneitems{
+    width: 80%  !important;
+        margin: 0 auto;
+    }
+
+    .beneimg{
+        margin: 0 auto;
+    }
+
+    .benepara{
+        padding-left: 30px !important;
+    }
+
+    *{
+        overflow-x: hidden;
+    }
+}
